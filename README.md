@@ -667,7 +667,7 @@ El estado es válido por estas razones:
 
 ### 7.1.  Justificación de la estrategia de transformación de jerarquías
 
-- si se identificaron jerarquías en el MC.
+- En la primera jerarquía con la superclase Usuario hemos utilizado la estratégia 1 (una relación para cada clase de la jerarquía) dado que Socios y Personal tienen atributos distintos y lo hicieramos con una relación con toda la jerarquía contariamos con una alta cantidad de nulls, además de que Personal es a su vez una superclase. Para la jerarquía con la superclase Personal hemos seguido la estrategia 3 (una relación para toda la jerarquía) porque las subclases monitor, entrenadorPersonal y gestor no tienen ningún atributo. Al haber solo una tabla, la consulta de datos resulta mucho más sencilla.
 
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
