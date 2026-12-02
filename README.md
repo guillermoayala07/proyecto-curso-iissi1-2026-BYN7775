@@ -53,7 +53,6 @@ Por otro lado, que permita a los trabajadores asegurarse de un correcto desempe�
 | Término | Definición | Multimedia |
 |---|---|---|
 | **Actividad dirigida** | Actividad deportiva impartida por un monitor en una instalación concreta, con horario y plazas limitadas (natación, aquagym, zumba, yoga, pádel, spinning, hyrox). Solo pueden realizarla socios con plan oro o platino. | <img width="150" alt="Actividad Deportiva" src="https://github.com/user-attachments/assets/9171e284-51a1-4ca7-9eef-2f1e5300aac2" /> |
-| **gestor** | Trabajador del centro deportivo encargado de gestionar las asignaciones diarias a los monitores, registrar las altas de nuevos socios y tramitar las solicitudes de cambio de plan. | <img width="150" alt="Administrador" src="https://github.com/user-attachments/assets/f70ef0f9-aec9-408c-860f-ddf0eb7c7c13" /> |
 | **Aforo** | Número máximo de personas que admite una instalación. En las sesiones, determina el número máximo de plazas reservables. | <img width="150" alt="Aforo" src="https://github.com/user-attachments/assets/22829f43-c039-4da2-a1b4-5b5c89802652" /> |
 | **Alta de socio** | Trámite por el que una persona pasa a ser socia del centro contratando un plan. Lo registra directamente un gestor en el sistema. | <img width="150" alt="Darse de alta" src="https://github.com/user-attachments/assets/c4550f5f-3e36-4d3d-b965-b6525d135d35" /> |
 | **Aquagym** | Actividad dirigida de ejercicio físico en el agua, que se imparte en la piscina. | <img width="150" alt="Aquagym" src="https://github.com/user-attachments/assets/6bf3a18d-b779-4cfe-ba7f-523a3d4817e9" /> |
@@ -62,6 +61,7 @@ Por otro lado, que permita a los trabajadores asegurarse de un correcto desempe�
 | **Director** | Responsable de VISOSPORT, que necesita tener centralizada la información de los trabajadores del centro. | <img width="150" alt="Director" src="https://github.com/user-attachments/assets/753bcc66-fcc2-486d-9d64-f6032b52c184" /> |
 | **Entrenador personal** | Trabajador que entrena individualmente a los socios con plan platino que tiene asignados. Diseña y actualiza sus rutinas. | <img width="150" alt="Entrenador personal" src="https://github.com/user-attachments/assets/e42b7f62-1ccd-401e-912e-3c63144553d8" /> |
 | **Entrenamiento personal** | Servicio de entrenamiento individualizado, con rutina propia, disponible solo para socios con plan platino. Se realiza en la sala de musculación. | <img width="150" alt="Entrenamiento personal" src="https://github.com/user-attachments/assets/be9dc857-22bc-4714-b678-06bcf89af6b3" /> |
+| **Gestor** | Trabajador del centro deportivo encargado de gestionar las asignaciones diarias a los monitores, registrar las altas de nuevos socios y tramitar las solicitudes de cambio de plan. | <img width="150" alt="Administrador" src="https://github.com/user-attachments/assets/f70ef0f9-aec9-408c-860f-ddf0eb7c7c13" /> |
 | **Horario** | Franja de día y hora en la que tiene lugar una sesión o una reserva de pista. | <img width="150" alt="Horario" src="https://github.com/user-attachments/assets/17a97ae9-609b-48d8-93f5-6bbb81be2326" /> |
 | **Hyrox** | Actividad dirigida de entrenamiento funcional que combina carrera y ejercicios de fuerza, que se imparte en la sala de Hyrox. | <img width="150" alt="hyrox" src="https://github.com/user-attachments/assets/7a61887c-b60b-43af-aa89-498a74796980" /> |
 | **Instalación** | Espacio físico del centro (sala de musculación, piscina, piscina de relajación, salas multifuncionales, pistas de pádel, sala de cardio, sala de Hyrox) con un aforo máximo. | <img width="150" alt="instalacion" src="https://github.com/user-attachments/assets/6a4af816-fd39-4d7d-a409-960d24b67686" /> |
@@ -76,13 +76,13 @@ Por otro lado, que permita a los trabajadores asegurarse de un correcto desempe�
 | **Plan oro** | Plan que da acceso a todas las instalaciones y a las actividades dirigidas. | <img width="150" alt="oro" src="https://github.com/user-attachments/assets/83a83702-1fda-4c78-9693-b5ca702caa9f" /> |
 | **Plan platino** | Plan que da acceso a todas las instalaciones y actividades, con la posibilidad de contar con un entrenador personal. | <img width="150" alt="platino" src="https://github.com/user-attachments/assets/81ef1249-13aa-4121-914f-64d0fb37ea41" /> |
 | **Reserva** | Plaza que un socio asegura en una sesión o en una pista de pádel, respetando el aforo y las condiciones de su plan. | <img width="150" alt="reserva" src="https://github.com/user-attachments/assets/1a26a513-f570-4cd3-b048-50c93e591397" /> |
-| **Reserva de pista** | Reserva de una pista de pádel por parte de un socio para uso propio, en una franja horaria en la que no haya ninguna clase programada. Puede cancelarse con al menos 2 horas de antelación. | <img width="150" alt="Reserva de pista" src="https://github.com/user-attachments/assets/3b781ebb-bdf1-4e3b-a4db-755878606808" /> |
+| **Reserva de pista** | Reserva por parte de un socio de una franja de alquiler de una pista de pádel, que el centro programa como una sesión sin monitor. Cada franja admite una sola reserva activa y puede cancelarse con al menos 2 horas de antelación. | <img width="150" alt="Reserva de pista" src="https://github.com/user-attachments/assets/3b781ebb-bdf1-4e3b-a4db-755878606808" /> |
 | **Rutina** | Conjunto de ejercicios diseñado por un entrenador personal para un socio, que puede actualizar y que el socio consulta desde el sistema. | <img width="150" alt="rutina" src="https://github.com/user-attachments/assets/01351d64-02c0-4a59-bd6b-bd16e7492cf1" /> |
 | **Sala de cardio** | Instalación equipada con bicicletas de spinning y equipamiento cardiovascular, donde se imparte spinning. | <img width="150" alt="Cardio" src="https://github.com/user-attachments/assets/b01b70a7-b798-4069-a7c1-ce68653a273e" /> |
 | **Sala de Hyrox** | Instalación específica en la que se imparte la actividad Hyrox. | <img width="150" alt="Sala de hyrox" src="https://github.com/user-attachments/assets/9f8d53dc-2aca-4a4c-ae4b-e5355629e622" /> |
 | **Sala de musculación** | Instalación de entrenamiento con pesas y máquinas, en la que se realiza el entrenamiento personal. | <img width="150" alt="Sala de musculacion" src="https://github.com/user-attachments/assets/78abfee9-4891-4863-b166-9dbfe27ed367" /> |
 | **Sala multifuncional** | Instalación polivalente en la que se imparten zumba y yoga. El centro dispone de dos. | <img width="150" alt="sala multifuncional" src="https://github.com/user-attachments/assets/5560ad7a-4219-47c4-9ab4-f77489a6d20e" /> |
-| **Sesión** | Celebración concreta de una actividad dirigida en una fecha, horario y sala determinados, con un monitor asignado y un número limitado de plazas. | <img width="150" alt="sesion" src="https://github.com/user-attachments/assets/fcc035b3-e639-46fc-8317-7e82dd1c4e5f" /> |
+| **Sesión** | Celebración concreta de una actividad en una fecha, horario e instalación determinados, con un número limitado de plazas. Las sesiones de actividades dirigidas tienen un monitor asignado; las franjas de alquiler de las pistas de pádel también se programan como sesiones, sin monitor. | <img width="150" alt="sesion" src="https://github.com/user-attachments/assets/fcc035b3-e639-46fc-8317-7e82dd1c4e5f" /> |
 | **Socio** | Cliente de VISOSPORT con un plan contratado. Consulta el horario de sesiones, reserva plaza, alquila pistas, solicita cambios de plan y, con plan platino, contrata un entrenador personal. | <img width="150" alt="Socio" src="https://github.com/user-attachments/assets/6469ad8b-feb9-41b5-944a-64c24d22d151" /> |
 | **Spinning** | Actividad dirigida de ciclismo indoor en grupo, con una bicicleta por asistente, que se imparte en la sala de cardio. | <img width="150" alt="spinning" src="https://github.com/user-attachments/assets/f11cc909-cb8f-4c05-b8fc-70c03816ec26" />|
 | **Trabajador** | Persona empleada en el centro: gestor, monitor o entrenador personal. | <img width="150" alt="Trabajador" src="https://github.com/user-attachments/assets/9a65aa24-1610-4dc2-95ec-e09bc3f00420" /> |
@@ -153,7 +153,7 @@ para planificar nuevas sesiones sin solapamientos.
 - Una reserva de pista cancelada no aparece como ocupación.
 - Una franja horaria sin sesiones ni reservas no aparece como ocupada.
 - Se debe aplicar la regla de negocio R.N.03: en el resultado no aparecen dos sesiones solapadas de una misma instalación.
-- Se debe aplicar la regla de negocio R.N.06: en el resultado de una pista no aparecen reservas solapadas entre sí ni con sesiones.
+- Se debe aplicar la regla de negocio R.N.06: en el resultado de una pista, cada franja tiene como máximo una reserva activa.
 
 #### R.F.04. Listado de sesiones sin monitor
 
@@ -209,14 +209,13 @@ para seguir mi plan de entrenamiento.
 #### R.F.08. Consultar mis socios asignados
 
 Como entrenador personal,
-quiero consultar los socios que tengo asignados junto con su rutina más reciente,
+quiero consultar los socios a los que he diseñado alguna rutina, junto con su rutina más reciente,
 para saber a quién entreno y qué rutina sigue cada uno.
 
 **Prueba de aceptación**
 
-- Un entrenador con socios asignados obtiene sus nombres y apellidos y la fecha de su rutina más reciente.
-- Un socio asignado que todavía no tiene rutina aparece indicando que no tiene rutina.
-- No aparecen socios asignados a otros entrenadores.
+- Un entrenador obtiene los socios a los que ha diseñado alguna rutina, con su nombre y apellidos y la fecha de su rutina más reciente.
+- No aparecen los socios cuyas rutinas ha diseñado otro entrenador.
 - Se debe aplicar la regla de negocio R.N.07: todos los socios del listado tienen plan platino.
 
 #### R.F.09. Listado de trabajadores
@@ -312,13 +311,13 @@ para programar sesiones de cada actividad en la instalación adecuada.
 ##### R.I.06. Sesiones
 
 Como gestor,
-quiero disponer de la siguiente información sobre las sesiones: actividad, instalación, fecha, hora de inicio, hora de fin y, cuando ya se haya asignado, monitor,
+quiero disponer de la siguiente información sobre las sesiones: actividad, instalación, fecha y hora de inicio, fecha y hora de fin y, cuando ya se haya asignado, monitor,
 para planificar las clases del centro.
 
 **Prueba de aceptación**
 
 - Se programa una sesión sin monitor y se consulta; después se le asigna un monitor y la consulta lo refleja.
-- No se permite programar una sesión cuya hora de fin sea anterior o igual a su hora de inicio.
+- No se permite programar una sesión cuya fecha y hora de fin sea anterior o igual a su fecha y hora de inicio.
 - No se permite asignar a una sesión un trabajador que no sea de tipo monitor.
 - No se permite programar una sesión en una instalación que no sea del tipo en el que se imparte su actividad.
 
@@ -338,30 +337,15 @@ para tener asegurada mi plaza en la actividad.
 ##### R.I.08. Reservas de pista
 
 Como socio,
-quiero que quede registrada la información de mis reservas de pista de pádel: socio, pista, fecha, hora de inicio, hora de fin y estado (activa o cancelada),
+quiero que quede registrada la información de mis reservas de pista de pádel: socio, franja de la pista reservada (que el centro programa como una sesión y que determina la pista, la fecha y el horario), fecha de la reserva, estado (activa o cancelada) y que se trata de una reserva de pista,
 para poder jugar en la franja que he elegido.
 
 **Prueba de aceptación**
 
 - Se registra una reserva de pista y aparece al consultar las reservas del socio y las de la pista.
-- No se permite registrar una reserva cuya hora de fin sea anterior o igual a su hora de inicio.
-- No se permite registrar una reserva sobre una instalación que no sea una pista de pádel.
+- No se permite registrar como reserva de pista una reserva de una sesión que no se celebra en una pista de pádel.
 - Una reserva cancelada conserva su registro con el estado cancelada.
 - Se deben aplicar las reglas de negocio R.N.05 y R.N.06.
-
-##### R.I.09. Entrenador personal asignado
-
-Como gestor,
-quiero disponer de la información sobre el entrenador personal asignado a cada socio con plan platino: socio, entrenador y fecha de inicio de la asignación,
-para saber qué socios entrena cada entrenador personal.
-
-**Prueba de aceptación**
-
-- Se asigna un entrenador personal a un socio con plan platino y aparece al consultar los socios del entrenador.
-- No se permite asignar como entrenador a un trabajador que no sea de tipo entrenador personal.
-- Un socio tiene como máximo un entrenador personal asignado.
-- Se cambia el entrenador personal de un socio: el nuevo entrenador sustituye al anterior, se actualiza la fecha de inicio y el socio deja de aparecer en el listado de socios del entrenador anterior.
-- Se debe aplicar la regla de negocio R.N.07.
 
 ##### R.I.10. Rutinas
 
@@ -373,18 +357,19 @@ para planificar el entrenamiento de cada socio y que este pueda consultarlo.
 
 - Se registra una rutina con varios ejercicios para un socio y se consulta con todos sus ejercicios.
 - No se permite registrar un ejercicio con series o repeticiones menores o iguales que cero.
-- No se permite registrar una rutina para un socio que no tiene asignado a ese entrenador personal.
+- No se permite registrar como autor de una rutina a un trabajador que no sea de tipo entrenador personal.
+- Se debe aplicar la regla de negocio R.N.07.
 
 ##### R.I.11. Solicitudes de cambio de plan
 
 Como gestor,
-quiero disponer de la siguiente información sobre las solicitudes de cambio de plan: socio solicitante, plan solicitado, fecha de la solicitud, estado (pendiente, aprobada o rechazada) y gestor que la tramita,
+quiero disponer de la siguiente información sobre las solicitudes de cambio de plan: socio solicitante, plan solicitado, fecha de la solicitud y estado (pendiente, aprobada o rechazada),
 para llevar un registro del estado de cada trámite.
 
 **Prueba de aceptación**
 
-- Se registra una solicitud nueva y queda en estado pendiente, sin gestor asignado.
-- Al tramitarla pasa a aprobada o rechazada y queda registrado el gestor que la tramitó.
+- Se registra una solicitud nueva y queda en estado pendiente.
+- Al tramitarla, un gestor la pasa a aprobada o rechazada.
 - No se permite registrar una solicitud sin socio solicitante o plan solicitado.
 
 ---
@@ -406,7 +391,7 @@ para evitar la sobreocupación y los problemas de seguridad.
 ##### R.N.02. Compatibilidad entre plan y actividad
 
 Como gestor,
-quiero que solo los socios con un plan que incluya actividades dirigidas (oro o platino) puedan reservar plaza en una sesión,
+quiero que solo los socios con un plan que incluya actividades dirigidas (oro o platino) puedan reservar plaza en una sesión de una actividad dirigida,
 para respetar las condiciones contratadas por cada socio.
 
 **Prueba de aceptación**
@@ -414,6 +399,7 @@ para respetar las condiciones contratadas por cada socio.
 - Un socio con plan oro reserva plaza en una sesión y no se recibe ningún mensaje de error.
 - Un socio con plan platino reserva plaza en una sesión y no se recibe ningún mensaje de error.
 - Un socio con plan bronce intenta reservar plaza en una sesión y se recibe un mensaje de error por no incluir su plan actividades dirigidas.
+- Un socio con plan bronce reserva una pista de pádel y no se recibe ningún mensaje de error.
 
 ##### R.N.03. No solapamiento de sesiones en una instalación
 
@@ -450,34 +436,31 @@ para que el centro pueda gestionar la plaza o la pista liberada.
 - Se cancela una reserva de plaza 3 horas antes del inicio de la sesión y no se recibe ningún mensaje de error.
 - Se cancela una reserva de plaza exactamente 2 horas antes del inicio y no se recibe ningún mensaje de error.
 - Se intenta cancelar una reserva de plaza con menos de 2 horas de antelación y se recibe un mensaje de error.
-- Se cancela una reserva de pista 3 horas antes de su hora de inicio y no se recibe ningún mensaje de error.
+- Se cancela una reserva de pista 3 horas antes del inicio de su franja y no se recibe ningún mensaje de error.
 - Se intenta cancelar una reserva de pista con menos de 2 horas de antelación y se recibe un mensaje de error.
 
-##### R.N.06. No solapamiento en las pistas de pádel
+##### R.N.06. Una única reserva activa por franja de pista
 
 Como socio,
-quiero que una pista de pádel no pueda tener una reserva activa que se solape con otra reserva activa ni con una sesión,
-para asegurarme de que no hay ninguna clase ni otra reserva en la franja que he elegido.
+quiero que cada franja de una pista de pádel solo pueda tener una reserva activa,
+para asegurarme de que nadie más tiene reservada la pista en la franja que he elegido.
 
 **Prueba de aceptación**
 
-- Se reserva una pista en una franja libre y no se recibe ningún mensaje de error.
-- Se intenta reservar una pista en una franja que se solapa con una clase programada y se recibe un mensaje de error.
-- Se intenta reservar una pista en una franja que se solapa con otra reserva activa y se recibe un mensaje de error.
-- Se reserva una pista en una franja en la que solo hay una reserva cancelada y no se recibe ningún mensaje de error.
-- Se programa una sesión en una pista en una franja que ya tiene una reserva activa y se recibe un mensaje de error.
+- Se reserva una franja de pista libre y no se recibe ningún mensaje de error.
+- Se intenta reservar una franja de pista que ya tiene una reserva activa y se recibe un mensaje de error.
+- Se reserva una franja de pista en la que solo hay una reserva cancelada y no se recibe ningún mensaje de error.
 
-##### R.N.07. Entrenador personal solo para el plan platino
+##### R.N.07. Rutinas solo para el plan platino
 
 Como gestor,
-quiero que solo los socios con plan platino puedan tener un entrenador personal asignado,
+quiero que solo los socios con plan platino puedan tener rutinas diseñadas por un entrenador personal,
 para respetar las condiciones contratadas por cada socio.
 
 **Prueba de aceptación**
 
-- Se asigna un entrenador personal a un socio con plan platino y no se recibe ningún mensaje de error.
-- Se intenta asignar un entrenador personal a un socio con plan bronce u oro y se recibe un mensaje de error.
-- Se intenta cambiar a un plan distinto de platino a un socio que tiene entrenador personal asignado y se recibe un mensaje de error.
+- Un entrenador personal diseña una rutina para un socio con plan platino y no se recibe ningún mensaje de error.
+- Se intenta registrar una rutina para un socio con plan bronce u oro y se recibe un mensaje de error.
 
 ---
 
@@ -487,10 +470,10 @@ Los requisitos generales (objetivos, o historias épicas) organizan jerárquicam
 
 | Objetivo (requisito general) | Requisitos de información | Reglas de negocio | Requisitos funcionales |
 |---|---|---|---|
-| **RG-1.** Gestionar los socios y sus planes, los trabajadores, las instalaciones, las actividades y la planificación de las sesiones (gestor) | R.I.01 Socios<br>R.I.02 Planes<br>R.I.03 Trabajadores<br>R.I.04 Instalaciones<br>R.I.05 Actividades dirigidas<br>R.I.06 Sesiones<br>R.I.11 Solicitudes de cambio de plan | R.N.03 No solapamiento de sesiones en una instalación<br>R.N.04 No solapamiento de sesiones de un monitor<br>R.N.06 No solapamiento en las pistas de pádel<br>R.N.07 Entrenador personal solo para el plan platino | R.F.03 Consultar la ocupación de una instalación<br>R.F.04 Listado de sesiones sin monitor<br>R.F.09 Listado de trabajadores<br>R.F.10 Listado de solicitudes pendientes |
+| **RG-1.** Gestionar los socios y sus planes, los trabajadores, las instalaciones, las actividades y la planificación de las sesiones (gestor) | R.I.01 Socios<br>R.I.02 Planes<br>R.I.03 Trabajadores<br>R.I.04 Instalaciones<br>R.I.05 Actividades dirigidas<br>R.I.06 Sesiones<br>R.I.11 Solicitudes de cambio de plan | R.N.03 No solapamiento de sesiones en una instalación<br>R.N.04 No solapamiento de sesiones de un monitor<br>R.N.06 Una única reserva activa por franja de pista<br>R.N.07 Rutinas solo para el plan platino | R.F.03 Consultar la ocupación de una instalación<br>R.F.04 Listado de sesiones sin monitor<br>R.F.09 Listado de trabajadores<br>R.F.10 Listado de solicitudes pendientes |
 | **RG-2.** Consultar las sesiones asignadas cada día (monitor) | R.I.06 Sesiones<br>R.I.07 Reservas de plaza | R.N.01 Límite de plazas por sesión<br>R.N.04 No solapamiento de sesiones de un monitor | R.F.05 Listado de socios con reserva en una sesión<br>R.F.06 Consultar mi agenda diaria |
-| **RG-3.** Gestionar las rutinas de los socios asignados (entrenador personal) | R.I.09 Entrenador personal asignado<br>R.I.10 Rutinas | R.N.07 Entrenador personal solo para el plan platino | R.F.07 Consultar mi rutina<br>R.F.08 Consultar mis socios asignados |
-| **RG-4.** Reservar plaza en las actividades, alquilar pistas de pádel y contratar un entrenador personal (socio) | R.I.07 Reservas de plaza<br>R.I.08 Reservas de pista<br>R.I.09 Entrenador personal asignado | R.N.01 Límite de plazas por sesión<br>R.N.02 Compatibilidad entre plan y actividad<br>R.N.05 Cancelación con antelación mínima<br>R.N.06 No solapamiento en las pistas de pádel<br>R.N.07 Entrenador personal solo para el plan platino | R.F.01 Consultar sesiones disponibles<br>R.F.02 Consultar mis reservas |
+| **RG-3.** Gestionar las rutinas de los socios asignados (entrenador personal) | R.I.10 Rutinas | R.N.07 Rutinas solo para el plan platino | R.F.07 Consultar mi rutina<br>R.F.08 Consultar mis socios asignados |
+| **RG-4.** Reservar plaza en las actividades, alquilar pistas de pádel y contratar un entrenador personal (socio) | R.I.07 Reservas de plaza<br>R.I.08 Reservas de pista | R.N.01 Límite de plazas por sesión<br>R.N.02 Compatibilidad entre plan y actividad<br>R.N.05 Cancelación con antelación mínima<br>R.N.06 Una única reserva activa por franja de pista<br>R.N.07 Rutinas solo para el plan platino | R.F.01 Consultar sesiones disponibles<br>R.F.02 Consultar mis reservas |
 
 ---
 
@@ -557,15 +540,17 @@ para proteger los datos personales de socios y trabajadores.
 
 #### Aclaraciones del diagrama UML de VISOSPORT
 
-Los requisitos de Información se encentran apilados a la izquierda para mejorar la organización del diagrama, nótese que en su nombre queda explicito con que entidad se relaciona. 
+Los requisitos de información se encuentran apilados a la izquierda para mejorar la organización del diagrama, nótese que en su nombre queda explicito con que entidad se relaciona. 
 
 Fechas
 FechaReserva: cuándo se hizo la reserva, no cuándo se usa (importante no confundir con fecha de inicio de sesion).
 fechas de Sesión (fecha, horaInicio, horaFin): cuándo ocurren (fecha, inicio, fin).
 fechaAlta / fechaContratacion: entrada del socio / del trabajador.
-fechaInicio (entrenador): desde cuándo lo lleva; se actualiza al cambiar.
 fechaCreacion (Rutina): cuando se creo la rutina.
 fechaSolicitud: cuando se realiza la solicitud.
+
+Reservas de pista
+Las franjas de alquiler de las pistas de pádel se programan como sesiones sin monitor; una reserva de pista es una reserva de una de esas sesiones y se distingue con el atributo esPistaPadel.
 
 ### 5.2. Escenarios de prueba
 
@@ -593,23 +578,23 @@ El estado es válido por estas razones:
 <img width="1111" height="837" alt="Captura de pantalla 2026-11-02 195817" src="https://github.com/user-attachments/assets/f9ed60fc-da12-4a2f-a886-b9c42779be36" />
 
 
-## Escenario de prueba 2: Cambio a plan platino, entrenador personal y rutina (válido)
+## Escenario de prueba 2: Cambio a plan platino y rutina (válido)
 
 ### Descripción textual
 
-Valida R.I.01, R.I.02, R.I.03, R.I.09, R.I.10, R.I.11 y R.N.07.
+Valida R.I.01, R.I.02, R.I.03, R.I.10, R.I.11 y R.N.07.
 
-Ana, que era socia con plan oro, solicitó el 10/09/2026 el cambio a plan platino. El gestor Javier Molina tramitó la solicitud y quedó en estado aprobada. Ana ya figura con plan platino, por lo que puede tener entrenador personal. Se le asigna a la entrenadora Elena Vega, que el 20/09/2026 le diseña una rutina con tres ejercicios.
+Ana, que era socia con plan oro, solicitó el 10/09/2026 el cambio a plan platino. Un gestor tramitó la solicitud y quedó en estado aprobada. Ana ya figura con plan platino, por lo que puede tener rutinas de un entrenador personal. El 20/09/2026, la entrenadora Elena Vega le diseña una rutina con tres ejercicios.
 
 El estado es válido por estas razones:
 
-* Ana tiene plan platino, condición necesaria para tener entrenador (R.N.07), y tiene un solo entrenador (0..1).
+* Ana tiene plan platino, condición necesaria para tener rutinas (R.N.07).
 
-* La rutina la diseña el entrenador asignado a esa socia.
+* La rutina la diseña un trabajador de tipo entrenador personal.
 
 * La rutina está compuesta por sus ejercicios, todos con series y repeticiones mayores que cero.
 
-* La solicitud aprobada tiene gestor asociado.
+* La solicitud tiene socio solicitante, plan solicitado y un estado válido.
   
 <img width="1097" height="783" alt="Captura de pantalla 2026-11-02 201059" src="https://github.com/user-attachments/assets/6efee617-68b8-430d-9c59-089f78a06759" />
 
@@ -619,55 +604,144 @@ El estado es válido por estas razones:
 
 ### Matriz de Trazabilidad: Requisitos Funcionales
 
-|  | Personal | Gestor | gestiona | Solicitud | solicita | Socio | esAsignadaA | Rutina | Ejercicio | diseña | Entrenador | realiza | Reserva | seReserva | Sesion | seAsigna | Monitor | seRealiza | Actividad | seRealizaEn | Instalacion |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **RF.01** | | | | | | X | | | | | | | X | X | X | X | X | X | X | X | X |
-| **RF.02** | | | | | | X | | | | | | X | X | X | X | | | | | X | X |
-| **RF.03** | | X | | | | | | | | | | | X | X | X | | | | | X | X |
-| **RF.04** | | X | | | | | | | | | | | | | X | X | X | | | | |
-| **RF.05** | | | | | | X | | | | | | X | X | X | X | | X | | | X | X |
-| **RF.06** | | | | | | | | | | | | | X | X | X | X | X | | | X | X |
-| **RF.07** | | | | | | X | X | X | X | X | X | | | | | | | | | | |
-| **RF.08** | | | | | | X | X | X | | | X | | | | | X | | | | | |
-| **RF.09** | X | X | | | | | | | | | X | | | | | | X | | | | |
-| **RF.10** | | X | X | X | X | X | | | | | | | | | | | | | | | |
+|  | Personal | Gestor | Solicitud | solicita | Socio | esAsignadaA | Rutina | Ejercicio | diseña | Entrenador | realiza | Reserva | seReserva | Sesion | seAsigna | Monitor | seRealiza | Actividad | seRealizaEn | Instalacion |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **RF.01** | | | | | X | | | | | | | X | X | X | X | X | X | X | X | X |
+| **RF.02** | | | | | X | | | | | | X | X | X | X | | | | | X | X |
+| **RF.03** | | X | | | | | | | | | | X | X | X | | | | | X | X |
+| **RF.04** | | X | | | | | | | | | | | | X | X | X | | | | |
+| **RF.05** | | | | | X | | | | | | X | X | X | X | | X | | | X | X |
+| **RF.06** | | | | | | | | | | | | X | X | X | X | X | | | X | X |
+| **RF.07** | | | | | X | X | X | X | X | X | | | | | | | | | | |
+| **RF.08** |  |  |  |  | X | X | X |  | X | X |  |  |  |  |  |  |  |  |  |  |
+| **RF.09** | X | X | | | | | | | | X | | | | | | X | | | | |
+| **RF.10** |  | X | X | X | X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ### Matriz de Trazabilidad: Requisitos de Información
 
-| Req | Personal | Gestor | gestiona | Solicitud | solicita | Socio | esAsignadaA | Rutina | Ejercicio | diseña | Entrenador | realiza | Reserva | seReserva | Sesion | seAsigna | Monitor | seRealiza | Actividad | seRealizaEn | Instalacion |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **RI.01** | | | | | | X | | | | | | | | | | | | | | | |
-| **RI.02** | | | | | | X | | | | | | | | | | | | | | | |
-| **RI.03** | X | X | | | | | | | | | X | | | | | | X | | | | |
-| **RI.04** | | | | | | | | | | | | | | | | | | | | | X |
-| **RI.05** | | | | | | | | | | | | | | | | | | | X | | |
-| **RI.06** | | | | | | | | | | | | | | | X | X | X | X | X | X | X |
-| **RI.07** | | | | | | X | | | | | | X | X | X | X | | | | | | |
-| **RI.08** | | | | | | X | | | | | | X | X | X | X | | | | | X | X |
-| **RI.09** | | | | | | X | | | | | X | | | | | X | | | | | |
-| **RI.10** | | | | | | X | X | X | X | X | X | | | | | | | | | | |
-| **RI.11** | | X | X | X | X | X | | | | | | | | | | | | | | | |
+| Req | Personal | Gestor | Solicitud | solicita | Socio | esAsignadaA | Rutina | Ejercicio | diseña | Entrenador | realiza | Reserva | seReserva | Sesion | seAsigna | Monitor | seRealiza | Actividad | seRealizaEn | Instalacion |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **RI.01** | | | | | X | | | | | | | | | | | | | | | |
+| **RI.02** | | | | | X | | | | | | | | | | | | | | | |
+| **RI.03** | X | X | | | | | | | | X | | | | | | X | | | | |
+| **RI.04** | | | | | | | | | | | | | | | | | | | | X |
+| **RI.05** | | | | | | | | | | | | | | | | | | X | | |
+| **RI.06** | | | | | | | | | | | | | | X | X | X | X | X | X | X |
+| **RI.07** | | | | | X | | | | | | X | X | X | X | | | | | | |
+| **RI.08** | | | | | X | | | | | | X | X | X | X | | | | | X | X |
+| **RI.10** | | | | | X | X | X | X | X | X | | | | | | | | | | |
+| **RI.11** |  |  | X | X | X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ### Matriz de Trazabilidad: Reglas de Negocio
 
-| Req | Personal | Gestor | gestiona | Solicitud | solicita | Socio | esAsignadaA | Rutina | Ejercicio | diseña | Entrenador | realiza | Reserva | seReserva | Sesion | seAsigna | Monitor | seRealiza | Actividad | seRealizaEn | Instalacion |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **RN.01** | | | | | | | | | | | | | X | X | X | | | | | X | X |
-| **RN.02** | | | | | | X | | | | | | X | X | X | X | | | X | X | | |
-| **RN.03** | | | | | | | | | | | | | | | X | | | | | X | X |
-| **RN.04** | | | | | | | | | | | | | | | X | X | X | | | | |
-| **RN.05** | | | | | | | | | | | | | X | X | X | | | | | X | X |
-| **RN.06** | | | | | | | | | | | | | X | X | X | | | | | X | X |
-| **RN.07** | | | | | | X | | | | | X | | | | | X | | | | | |
+| Req | Personal | Gestor | Solicitud | solicita | Socio | esAsignadaA | Rutina | Ejercicio | diseña | Entrenador | realiza | Reserva | seReserva | Sesion | seAsigna | Monitor | seRealiza | Actividad | seRealizaEn | Instalacion |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **RN.01** | | | | | | | | | | | | X | X | X | | | | | X | X |
+| **RN.02** | | | | | X | | | | | | X | X | X | X | | | X | X | | |
+| **RN.03** | | | | | | | | | | | | | | X | | | | | X | X |
+| **RN.04** | | | | | | | | | | | | | | X | X | X | | | | |
+| **RN.05** | | | | | | | | | | | | X | X | X | | | | | X | X |
+| **RN.06** |  |  |  |  |  |  |  |  |  |  |  | X | X | X |  |  |  |  | X | X |
+| **RN.07** |  |  |  |  | X | X | X |  | X | X |  |  |  |  |  |  |  |  |  |  |
 
 
 ## 7. Modelo relacional en 3FN
 
-- Relaciones obtenidas al aplicar la transformación del modelo conceptual.
+Notación: `!` clave primaria · `#` clave alternativa (única) · `@` clave ajena. Las columnas que admiten NULL se indican debajo de cada relación; el resto son NOT NULL.
 
-### 7.1.  Justificación de la estrategia de transformación de jerarquías
+### 7.1. Relaciones obtenidas al aplicar la transformación del modelo conceptual
 
-- En la primera jerarquía con la superclase Usuario hemos utilizado la estratégia 1 (una relación para cada clase de la jerarquía) dado que Socios y Personal tienen atributos distintos y lo hicieramos con una relación con toda la jerarquía contariamos con una alta cantidad de nulls, además de que Personal es a su vez una superclase. Para la jerarquía con la superclase Personal hemos seguido la estrategia 3 (una relación para toda la jerarquía) porque las subclases monitor, entrenadorPersonal y gestor no tienen ningún atributo. Al haber solo una tabla, la consulta de datos resulta mucho más sencilla.
+```
+Usuarios(!usuarioId, #dni, #email, #telefono, nombre, apellidos)
+
+Personal(!@usuarioId, fechaContratacion, tipo)
+    FK(usuarioId)/Usuarios
+    Dominios: tipo ∈ {Gestor, Monitor, EntrenadorPersonal}
+
+Socios(!@usuarioId, fechaAlta, plan)
+    FK(usuarioId)/Usuarios
+    Dominios: plan ∈ TipoPlan = {Bronce, Oro, Platino}
+
+Instalaciones(!instalacionId, #nombre, tipo, aforoMaximo)
+    Dominios: tipo ∈ TipoInstalacion = {SalaMusculacion, Piscina, PiscinaRelajacion,
+                     SalaMultifuncional, PistaPadel, SalaCardio, SalaHyrox}
+
+Actividades(!actividadId, #nombre, descripcion, tipoInstalacion)
+    Dominios: tipoInstalacion ∈ TipoInstalacion
+
+Sesiones(!sesionId, fechaHoraInicio, fechaHoraFin, @instalacionId, @actividadId, @monitorId)
+    FK(instalacionId)/Instalaciones
+    FK(actividadId)/Actividades
+    FK(monitorId)/Personal
+    Admiten NULL: monitorId
+
+Reservas(!reservaId, fechaReserva, estado, esPistaPadel, @socioId, @sesionId)
+    FK(socioId)/Socios
+    FK(sesionId)/Sesiones
+    Dominios: estado ∈ TipoEstadoReserva = {Activa, Cancelada}
+
+Rutina(!rutinaId, fechaCreacion, @socioId, @entrenadorPersonalId)
+    FK(socioId)/Socios
+    FK(entrenadorPersonalId)/Personal
+
+Ejercicios(!ejercicioId, nombre, numeroSeries, numeroRepeticiones, @rutinaId)
+    FK(rutinaId)/Rutina
+
+SolicitudesCambioPlan(!idSolicitudCambioPlan, plan, fechaSolicitud, estado, @socioId)
+    FK(socioId)/Socios
+    Dominios: plan ∈ TipoPlan; estado ∈ TipoEstadoCambioPlan = {Pendiente, Aprobada, Rechazada}
+```
+
+**Cómo se ha transformado cada elemento del modelo conceptual:**
+
+| Elemento del MC | Transformación |
+|:--|:--|
+| Usuario ← Socio, Personal | Estrategia 1: una relación por clase. La clave primaria de cada subclase (`usuarioId`) es a la vez clave ajena a `Usuarios` |
+| Personal ← Gestor, Monitor, EntrenadorPersonal | Estrategia 3: una única relación `Personal` con el atributo `tipo` |
+| Socio (1) —realiza— (*) Reserva | Clave ajena `socioId` en `Reservas` |
+| Reserva (*) —seReserva— (1) Sesion | Clave ajena `sesionId` en `Reservas` |
+| Sesion (*) —seRealizaEn— (1) Instalacion | Clave ajena `instalacionId` en `Sesiones` |
+| Sesion (*) —seRealiza— (1) Actividad | Clave ajena `actividadId` en `Sesiones` |
+| Sesion (*) —seAsigna— (0..1) Monitor | Clave ajena `monitorId` en `Sesiones`, opcional (una sesión puede programarse sin monitor) |
+| Rutina (*) —esAsignadaA— (1) Socio | Clave ajena `socioId` en `Rutina` |
+| Rutina (*) —diseña— (1) EntrenadorPersonal | Clave ajena `entrenadorPersonalId` en `Rutina` |
+| Rutina (1) ◆— (1..*) Ejercicio | Composición 1:N: clave ajena `rutinaId` en `Ejercicios` |
+| SolicitudCambioPlan (*) —solicita— (1) Socio | Clave ajena `socioId` en `SolicitudesCambioPlan` |
+| Enumerados | Atributos cuyo dominio es la lista de valores del enumerado (`ENUM` en SQL) |
+
+Las relaciones están en **3FN**: todas tienen una clave primaria atómica, ningún atributo depende de una parte de la clave y ningún atributo no clave depende de otro atributo no clave.
+
+### 7.2. Restricciones
+
+Restricciones que no recoge la notación anterior y su implementación prevista en SQL.
+
+| Nº | Restricción | Origen | Implementación |
+|:--|:--|:--|:--|
+| 1 | No puede haber dos usuarios con el mismo DNI, email o teléfono | R.I.01, R.I.03 | `UNIQUE` |
+| 2 | El plan de un socio y el plan solicitado son Bronce, Oro o Platino | R.I.02, R.I.11 | `ENUM` |
+| 3 | El tipo de un trabajador es Gestor, Monitor o EntrenadorPersonal | R.I.03 | `ENUM` |
+| 4 | No puede haber dos instalaciones con el mismo nombre; el aforo máximo es mayor que 0 | R.I.04 | `UNIQUE`, `CHECK` |
+| 5 | No puede haber dos actividades con el mismo nombre | R.I.05 | `UNIQUE` |
+| 6 | La fecha y hora de fin de una sesión es posterior a la de inicio | R.I.06 | `CHECK` |
+| 7 | El monitor de una sesión debe ser un trabajador de tipo Monitor | R.I.06 | Trigger |
+| 8 | Una sesión se programa en una instalación del tipo de su actividad | R.I.06 | Trigger |
+| 9 | Un socio no puede tener dos reservas activas en la misma sesión | R.I.07 | Trigger |
+| 10 | Una reserva con `esPistaPadel = TRUE` es de una sesión en una instalación de tipo PistaPadel, y al revés | R.I.08 | Trigger |
+| 11 | El entrenador de una rutina debe ser un trabajador de tipo EntrenadorPersonal | R.I.10 | Trigger |
+| 12 | El número de series y de repeticiones de un ejercicio es mayor que 0 | R.I.10 | `CHECK` |
+| 13 | Una solicitud tiene siempre socio solicitante y plan solicitado; nace en estado Pendiente | R.I.11 | `NOT NULL`, `DEFAULT` |
+| 14 | El número de reservas activas de una sesión no supera el aforo de su instalación | R.N.01 | Trigger |
+| 15 | Solo los socios con plan Oro o Platino reservan plaza en sesiones de actividades dirigidas | R.N.02 | Trigger |
+| 16 | Una instalación no tiene dos sesiones que se solapen | R.N.03 | Trigger |
+| 17 | Un monitor no tiene asignadas dos sesiones que se solapen | R.N.04 | Trigger |
+| 18 | Una reserva solo se cancela con al menos 2 horas de antelación al inicio de su sesión | R.N.05 | Trigger |
+| 19 | Una sesión en pista de pádel solo puede tener una reserva activa | R.N.06 | Trigger |
+| 20 | Solo los socios con plan Platino pueden tener rutinas | R.N.07 | Trigger |
+
+### 7.3. Justificación de la estrategia de transformación de jerarquías
+
+- **Usuario ← Socio, Personal {completa, disjunta}: estrategia 1 (una relación por cada clase).** Socio y Personal tienen atributos propios distintos (`fechaAlta` y `plan` frente a `fechaContratacion`), por lo que una sola relación tendría muchos NULL. Además, Personal es a su vez superclase de otra jerarquía, y otras relaciones apuntan por separado a socios y a trabajadores, de modo que cada clave ajena apunta directamente a la relación correcta (`Socios` o `Personal`).
+- **Personal ← Gestor, Monitor, EntrenadorPersonal {completa, disjunta}: estrategia 3 (una relación para toda la jerarquía).** Las subclases no tienen atributos propios, así que una única relación `Personal` con el atributo `tipo` no genera ningún NULL y simplifica las consultas. Al ser la jerarquía completa y disjunta, cada trabajador tiene exactamente un valor de `tipo`. Como contrapartida, las claves ajenas `monitorId` y `entrenadorPersonalId` apuntan a `Personal`, y que el trabajador sea del tipo correcto se garantiza con triggers (restricciones 7 y 11).
 
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
@@ -692,5 +766,3 @@ El estado es válido por estas razones:
 
 Se consideran todo tipo de constraints declarativas (aquellas definidas durante el CREATE TABLE).
 -- fin entregable 3 --
-
-
