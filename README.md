@@ -347,7 +347,7 @@ para poder jugar en la franja que he elegido.
 - Una reserva cancelada conserva su registro con el estado cancelada.
 - Se deben aplicar las reglas de negocio R.N.05 y R.N.06.
 
-##### R.I.10. Rutinas
+##### R.I.09. Rutinas
 
 Como entrenador personal,
 quiero disponer de la siguiente información sobre las rutinas de mis socios: socio, entrenador, fecha de creación y, para cada ejercicio, su nombre, número de series y número de repeticiones,
@@ -360,7 +360,7 @@ para planificar el entrenamiento de cada socio y que este pueda consultarlo.
 - No se permite registrar como autor de una rutina a un trabajador que no sea de tipo entrenador personal.
 - Se debe aplicar la regla de negocio R.N.07.
 
-##### R.I.11. Solicitudes de cambio de plan
+##### R.I.10. Solicitudes de cambio de plan
 
 Como gestor,
 quiero disponer de la siguiente información sobre las solicitudes de cambio de plan: socio solicitante, plan solicitado, fecha de la solicitud y estado (pendiente, aprobada o rechazada),
@@ -470,9 +470,9 @@ Los requisitos generales (objetivos, o historias épicas) organizan jerárquicam
 
 | Objetivo (requisito general) | Requisitos de información | Reglas de negocio | Requisitos funcionales |
 |---|---|---|---|
-| **RG-1.** Gestionar los socios y sus planes, los trabajadores, las instalaciones, las actividades y la planificación de las sesiones (gestor) | R.I.01 Socios<br>R.I.02 Planes<br>R.I.03 Trabajadores<br>R.I.04 Instalaciones<br>R.I.05 Actividades dirigidas<br>R.I.06 Sesiones<br>R.I.11 Solicitudes de cambio de plan | R.N.03 No solapamiento de sesiones en una instalación<br>R.N.04 No solapamiento de sesiones de un monitor<br>R.N.06 Una única reserva activa por franja de pista<br>R.N.07 Rutinas solo para el plan platino | R.F.03 Consultar la ocupación de una instalación<br>R.F.04 Listado de sesiones sin monitor<br>R.F.09 Listado de trabajadores<br>R.F.10 Listado de solicitudes pendientes |
+| **RG-1.** Gestionar los socios y sus planes, los trabajadores, las instalaciones, las actividades y la planificación de las sesiones (gestor) | R.I.01 Socios<br>R.I.02 Planes<br>R.I.03 Trabajadores<br>R.I.04 Instalaciones<br>R.I.05 Actividades dirigidas<br>R.I.06 Sesiones<br>R.I.10 Solicitudes de cambio de plan | R.N.03 No solapamiento de sesiones en una instalación<br>R.N.04 No solapamiento de sesiones de un monitor<br>R.N.06 Una única reserva activa por franja de pista<br>R.N.07 Rutinas solo para el plan platino | R.F.03 Consultar la ocupación de una instalación<br>R.F.04 Listado de sesiones sin monitor<br>R.F.09 Listado de trabajadores<br>R.F.10 Listado de solicitudes pendientes |
 | **RG-2.** Consultar las sesiones asignadas cada día (monitor) | R.I.06 Sesiones<br>R.I.07 Reservas de plaza | R.N.01 Límite de plazas por sesión<br>R.N.04 No solapamiento de sesiones de un monitor | R.F.05 Listado de socios con reserva en una sesión<br>R.F.06 Consultar mi agenda diaria |
-| **RG-3.** Gestionar las rutinas de los socios asignados (entrenador personal) | R.I.10 Rutinas | R.N.07 Rutinas solo para el plan platino | R.F.07 Consultar mi rutina<br>R.F.08 Consultar mis socios asignados |
+| **RG-3.** Gestionar las rutinas de los socios asignados (entrenador personal) | R.I.09 Rutinas | R.N.07 Rutinas solo para el plan platino | R.F.07 Consultar mi rutina<br>R.F.08 Consultar mis socios asignados |
 | **RG-4.** Reservar plaza en las actividades, alquilar pistas de pádel y contratar un entrenador personal (socio) | R.I.07 Reservas de plaza<br>R.I.08 Reservas de pista | R.N.01 Límite de plazas por sesión<br>R.N.02 Compatibilidad entre plan y actividad<br>R.N.05 Cancelación con antelación mínima<br>R.N.06 Una única reserva activa por franja de pista<br>R.N.07 Rutinas solo para el plan platino | R.F.01 Consultar sesiones disponibles<br>R.F.02 Consultar mis reservas |
 
 ---
@@ -582,7 +582,7 @@ El estado es válido por estas razones:
 
 ### Descripción textual
 
-Valida R.I.01, R.I.02, R.I.03, R.I.10, R.I.11 y R.N.07.
+Valida R.I.01, R.I.02, R.I.03, R.I.09, R.I.10 y R.N.07.
 
 Ana, que era socia con plan oro, solicitó el 10/09/2026 el cambio a plan platino. Un gestor tramitó la solicitud y quedó en estado aprobada. Ana ya figura con plan platino, por lo que puede tener rutinas de un entrenador personal. El 20/09/2026, la entrenadora Elena Vega le diseña una rutina con tres ejercicios.
 
@@ -629,8 +629,8 @@ El estado es válido por estas razones:
 | **RI.06** | | | | | | | | | | | | | | X | X | X | X | X | X | X |
 | **RI.07** | | | | | X | | | | | | X | X | X | X | | | | | | |
 | **RI.08** | | | | | X | | | | | | X | X | X | X | | | | | X | X |
-| **RI.10** | | | | | X | X | X | X | X | X | | | | | | | | | | |
-| **RI.11** |  |  | X | X | X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **RI.09** | | | | | X | X | X | X | X | X | | | | | | | | | | |
+| **RI.10** |  |  | X | X | X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ### Matriz de Trazabilidad: Reglas de Negocio
 
@@ -718,7 +718,7 @@ Restricciones que no recoge la notación anterior y su implementación prevista 
 | Nº | Restricción | Origen | Implementación |
 |:--|:--|:--|:--|
 | 1 | No puede haber dos usuarios con el mismo DNI, email o teléfono | R.I.01, R.I.03 | `UNIQUE` |
-| 2 | El plan de un socio y el plan solicitado son Bronce, Oro o Platino | R.I.02, R.I.11 | `ENUM` |
+| 2 | El plan de un socio y el plan solicitado son Bronce, Oro o Platino | R.I.02, R.I.10 | `ENUM` |
 | 3 | El tipo de un trabajador es Gestor, Monitor o EntrenadorPersonal | R.I.03 | `ENUM` |
 | 4 | No puede haber dos instalaciones con el mismo nombre; el aforo máximo es mayor que 0 | R.I.04 | `UNIQUE`, `CHECK` |
 | 5 | No puede haber dos actividades con el mismo nombre | R.I.05 | `UNIQUE` |
@@ -727,9 +727,9 @@ Restricciones que no recoge la notación anterior y su implementación prevista 
 | 8 | Una sesión se programa en una instalación del tipo de su actividad | R.I.06 | Trigger |
 | 9 | Un socio no puede tener dos reservas activas en la misma sesión | R.I.07 | Trigger |
 | 10 | Una reserva con `esPistaPadel = TRUE` es de una sesión en una instalación de tipo PistaPadel, y al revés | R.I.08 | Trigger |
-| 11 | El entrenador de una rutina debe ser un trabajador de tipo EntrenadorPersonal | R.I.10 | Trigger |
-| 12 | El número de series y de repeticiones de un ejercicio es mayor que 0 | R.I.10 | `CHECK` |
-| 13 | Una solicitud tiene siempre socio solicitante y plan solicitado; nace en estado Pendiente | R.I.11 | `NOT NULL`, `DEFAULT` |
+| 11 | El entrenador de una rutina debe ser un trabajador de tipo EntrenadorPersonal | R.I.09 | Trigger |
+| 12 | El número de series y de repeticiones de un ejercicio es mayor que 0 | R.I.09 | `CHECK` |
+| 13 | Una solicitud tiene siempre socio solicitante y plan solicitado; nace en estado Pendiente | R.I.10 | `NOT NULL`, `DEFAULT` |
 | 14 | El número de reservas activas de una sesión no supera el aforo de su instalación | R.N.01 | Trigger |
 | 15 | Solo los socios con plan Oro o Platino reservan plaza en sesiones de actividades dirigidas | R.N.02 | Trigger |
 | 16 | Una instalación no tiene dos sesiones que se solapen | R.N.03 | Trigger |
