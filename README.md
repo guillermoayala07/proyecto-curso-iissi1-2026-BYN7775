@@ -628,7 +628,7 @@ El estado es válido por estas razones:
 
 Notación: `!` clave primaria · `#` clave alternativa (única) · `@` clave ajena. Las columnas que admiten NULL se indican debajo de cada relación; el resto son NOT NULL.
 
-### Relaciones obtenidas al aplicar la transformación del modelo conceptual
+### 7.1. Relaciones obtenidas al aplicar la transformación del modelo conceptual
 
 ```
 Usuarios(!usuarioId, #dni, #email, #telefono, nombre, apellidos)
@@ -671,7 +671,7 @@ SolicitudesCambioPlan(!idSolicitudCambioPlan, plan, fechaSolicitud, estado, @soc
     Dominios: plan ∈ TipoPlan; estado ∈ TipoEstadoCambioPlan = {Pendiente, Aprobada, Rechazada}
 ```
 
-### 7.1. Justificación de la estrategia de transformación de jerarquías
+### 7.2. Justificación de la estrategia de transformación de jerarquías
 
 - **Usuario ← Socio, Personal {completa, disjunta}: estrategia 1 (una relación por cada clase).** Socio y Personal tienen atributos propios distintos (`fechaAlta` y `plan` frente a `fechaContratacion`), por lo que una sola relación tendría muchos NULL. Además, Personal es a su vez superclase de otra jerarquía, y otras relaciones apuntan por separado a socios y a trabajadores, de modo que cada clave ajena apunta directamente a la relación correcta (`Socios` o `Personal`).
-- **Personal ← Gestor, Monitor, EntrenadorPersonal {completa, disjunta}: estrategia 3 (una relación para toda la jerarquía).** Las subclases no tienen atributos propios, así que una única relación `Personal` con el atributo `tipo` no genera ningún NULL y simplifica las consultas. Al ser la jerarquía completa y disjunta, cada trabajador tiene exactamente un valor de `tipo`. Como contrapartida, las claves ajenas `monitorId` y `entrenadorPersonalId` apuntan a `Personal`, y que el trabajador sea del tipo correcto se garantiza con triggers (restricciones 7 y 10).
+- **Personal ← Gestor, Monitor, EntrenadorPersonal {completa, disjunta}: estrategia 3 (una relación para toda la jerarquía).** Las subclases no tienen atributos propios, así que una única relación `Personal` con el atributo `tipo` no genera ningún NULL y simplifica las consultas. Al ser la jerarquía completa y disjunta, cada trabajador tiene exactamente un valor de `tipo`. Como contrapartida, las claves ajenas `monitorId` y `entrenadorPersonalId` apuntan a `Personal`, y que el trabajador sea del tipo correcto se garantiza con triggers.
