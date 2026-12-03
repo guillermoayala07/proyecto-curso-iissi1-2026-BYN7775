@@ -1,4 +1,4 @@
-<img width="6584" height="4716" alt="image" src="https://github.com/user-attachments/assets/c089706e-4fe2-4f6b-a0ca-4380cf9dbbc6" /># VISOSPORT
+# VISOSPORT
 
 ## Miembros del grupo L3-ABS-8
 
