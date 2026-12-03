@@ -1,4 +1,4 @@
-# VISOSPORT
+<img width="6584" height="4716" alt="image" src="https://github.com/user-attachments/assets/c089706e-4fe2-4f6b-a0ca-4380cf9dbbc6" /># VISOSPORT
 
 ## Miembros del grupo L3-ABS-8
 
@@ -516,7 +516,7 @@ para proteger los datos personales de socios y trabajadores.
 
 ### 5.1. Diagramas de clases UML
 
-<img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/718aa698-6ee0-4e36-9bbf-63f6b9923fcd" />
+<img width="6584" height="4716" alt="image" src="https://github.com/user-attachments/assets/a2b3440a-3e49-4ea3-ba37-7678efbb7b9a" />
 
 #### Aclaraciones del diagrama UML de VISOSPORT
 
