@@ -516,7 +516,7 @@ para proteger los datos personales de socios y trabajadores.
 
 ### 5.1. Diagramas de clases UML
 
-<img width="6584" height="4716" alt="image" src="https://github.com/user-attachments/assets/a2b3440a-3e49-4ea3-ba37-7678efbb7b9a" />
+<img width="6584" height="4716" alt="image" src="https://github.com/user-attachments/assets/794e5c01-012f-4061-8318-421926aab646" />
 
 #### Aclaraciones del diagrama UML de VISOSPORT
 
