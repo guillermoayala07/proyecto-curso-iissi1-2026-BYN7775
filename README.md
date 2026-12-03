@@ -577,7 +577,7 @@ El estado es válido por estas razones:
 
 ##### Diagrama de objetos
 
-<img width="1097" height="783" alt="Captura de pantalla 2026-11-02 201059" src="https://github.com/user-attachments/assets/6efee617-68b8-430d-9c59-089f78a06759" />
+<img width="1496" height="770" alt="Captura de pantalla 2026-12-03 135422" src="https://github.com/user-attachments/assets/f3b9266d-0c86-4a03-bfae-4a0207feb2d3" />
 
 
 
