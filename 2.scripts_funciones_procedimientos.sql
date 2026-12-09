@@ -24,7 +24,8 @@ BEGIN
 	-- INICIALIZACION DE LA HORA DE INICIO
 	SELECT fechaHoraInicio INTO v_inicio
 	FROM sesiones
-	WHERE sesionId = p_sesionID;
+	WHERE sesionId = p_sesionID
+	FOR UPDATE;
 	
 	-- COMPROBAR QUE LA SESION EXISTE
 	IF v_inicio IS NULL THEN 
@@ -33,7 +34,7 @@ BEGIN
 	END IF;
 	
 	-- COMPROBAR QUE LA SESION NO HAYA CADUCADO
-	IF v_inicio <= CURDATE() THEN
+	IF v_inicio <= NOW() THEN
 		SIGNAL SQLSTATE '45000'
 		SET MESSAGE_TEXT = 'No se puede reservar una sesión que ya ha comenzado';
 	END IF;
@@ -114,7 +115,9 @@ END //
 DELIMITER ; 
 
 CALL pCancelarReserva(10, 5);
-/*CALL pCancelarReserva(10, 5);
+
+/*-- DEBE FALLAR
+CALL pCancelarReserva(10, 5);
 CALL pCancelarReserva(11, 3)
 CALL pCancelarReserva(10, 6);
 CALL pCancelarReserva(10, 999);
@@ -195,7 +198,8 @@ BEGIN
 	
 	SELECT socioId, plan, estado INTO v_socioId, v_plan, v_estadoActual
 	FROM solicitudesCambioPlan
-	WHERE solicitudCambioPlanId = p_solicitudCambioPlanId;
+	WHERE solicitudCambioPlanId = p_solicitudCambioPlanId
+	FOR UPDATE;
 	
 	-- COMPROBACIONES
 	IF v_estadoActual IS NULL THEN 
@@ -209,9 +213,15 @@ BEGIN
 	END IF;
 	
 	-- TRAMITAR SOLICITUD
-	UPDATE socios
-	SET plan = v_plan
-	WHERE usuarioId = v_socioId;
+	UPDATE solicitudesCambioPlan 
+	SET estado = p_estado 
+	WHERE solicitudCambioPlanId = p_solicitudCambioPlanId;
+	
+	IF p_estado = 'Aprobada' THEN
+		UPDATE socios
+		SET plan = v_plan
+		WHERE usuarioId = v_socioId;
+	END IF;
 	
 	COMMIT;
 END //
@@ -243,5 +253,11 @@ BEGIN
 	-- PROGRAMAR SESION
 	INSERT INTO sesiones (fechaHoraInicio, fechaHoraFin, instalacionId, actividadId, monitorId)
 	VALUES (p_fechaHoraInicio, p_fechaHoraFin, p_instalacionId, p_actividadId, p_monitorId);
+	
+	COMMIT;
 END //
-DELIMITER // 
+DELIMITER ;
+
+CALL pProgramarSesion('2026-12-20 10:00', '2026-12-20 11:00', 4, 3, NULL);
+/* -- DEBE FALLAR
+CALL pProgramarSesion('2026-12-20 12:00', '2026-12-20 11:00', 4, 3, NULL);*/ 
