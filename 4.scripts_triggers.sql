@@ -54,7 +54,7 @@ DELIMITER ;
 -- ==============================
 
 DELIMITER //
-CREATE OR REPLACE TRIGGER tRutinaAforo
+CREATE OR REPLACE TRIGGER tReservasAforo
 BEFORE INSERT OR UPDATE ON reservas
 FOR EACH ROW
 BEGIN
@@ -72,7 +72,7 @@ BEGIN
 		WHERE s.sesionId = NEW.sesionId;
 		
 	-- COMPROBAR AFORO
-	IF v_reservasActivas >= v_aforo THEN
+	IF v_reservasActivas >= v_aforo AND NEW.estado = 'Activa' THEN
 		SIGNAL SQLSTATE '45000'
 		SET MESSAGE_TEXT = 'R.N.01: El aforo esta completo';
 	END IF;
@@ -87,7 +87,7 @@ CALL pReservarPlaza(12, 5);*/
 -- ==============================
 
 DELIMITER // 
-CREATE OR REPLACE TRIGGER tReservasAforo
+CREATE OR REPLACE TRIGGER tReservasCancelacion
 BEFORE UPDATE ON reservas
 FOR EACH ROW 
 BEGIN
@@ -141,3 +141,69 @@ DELIMITER ;
 /*-- DEBE FALLAR
 INSERT INTO sesiones (fechaHoraInicio, fechaHoraFin, instalacionId, actividadId)
 VALUES ('2026-12-14 18:15', '2026-12-14 18:45', 4, 3);*/
+
+-- ==============================
+-- COMPROBAR DOS RESERVAS ACTIVAS DE UN SOCIO (RI 07)
+-- ==============================
+
+DELIMITER //
+CREATE OR REPLACE TRIGGER tSesionReservasDuplicada
+BEFORE INSERT OR UPDATE ON reservas
+FOR EACH ROW
+BEGIN
+	DECLARE v_reservasActivasSocio INT;
+	
+	SELECT COUNT(socioId) INTO v_reservasActivasSocio
+	FROM reservas  
+	WHERE socioId = NEW.socioId 
+		AND estado = 'Activa'
+		AND sesionId = NEW.sesionId 
+		AND reservaId <> NEW.reservaId; -- HAY QUE EXCLUIRSE A SI MISMA PO SI ES UN UPDATE
+	
+	-- SI ES UN UPDATE LA RESERVA PODRIA NO SER ACTIVA SINO UNA CANCELACION, EN ESE CASO SI SE PUEDE HACER UPDATE
+	IF NEW.estado = 'Activa' AND v_reservasActivasSocio >= 1 THEN
+		SIGNAL SQLSTATE '45000'
+		SET MESSAGE_TEXT = 'R.I.07: Un socio no puede tener dos reservas activas en la misma sesion';
+	END IF;
+END //
+DELIMITER ;
+
+-- COMPROBAR QUE LA CANCELACION SIGUE FUNCIONANDO
+UPDATE reservas SET estado = 'Cancelada' WHERE reservaId = 5;
+
+/* -- DEBE FALLAR
+INSERT INTO reservas (socioId, sesionId) VALUES (10, 3);
+UPDATE reservas SET estado = 'Activa' WHERE reservaId = 5; */
+
+-- ==============================
+-- COMPROBAR UN MONITOR SOLAPADO EN DOS SESIONES (RN 04)
+-- ==============================
+
+DELIMITER // 
+CREATE OR REPLACE TRIGGER tMonitorSolapado
+BEFORE INSERT OR UPDATE ON sesiones
+FOR EACH ROW
+BEGIN
+	DECLARE v_sesionesSolapadas INT;
+	
+	SELECT COUNT(sesionId) INTO v_sesionesSolapadas
+	FROM sesiones 
+	WHERE sesionId <> NEW.sesionId -- EXCLUIRSE A SI MISMO POR SI ES UN UPDATE
+		AND monitorId IS NOT NULL -- SI LA SESION TIENE UN MONITOR
+		AND monitorId = NEW.monitorId -- Y ESTE MONITOR ES EL QUE ESTAMOS ASIGNANDO
+		AND fechaHoraInicio < NEW.fechaHoraFin -- COMPROBAMOS LA SOLAPACION
+		AND NEW.fechaHoraInicio < fechaHoraFin;
+		
+	IF v_sesionesSolapadas > 0 THEN
+		SIGNAL SQLSTATE '45000'
+		SET MESSAGE_TEXT = 'R.N 04: Un monitor no puede estar asignado en dos sesiones que se solapen';
+	END IF;
+END // 
+DELIMITER ;
+
+/* -- DEBE FALLAR
+INSERT INTO sesiones (fechaHoraInicio, fechaHoraFin, instalacionId, actividadId, monitorId)
+VALUES ('2026-12-14 18:30', '2026-12-14 19:30', 8, 3, 4);*/
+
+UPDATE sesiones SET monitorId = 4 WHERE sesionId = 7;   -- falla: la sesión 7 se solapa con la 6 que ya tiene el monitor 4
+UPDATE sesiones SET monitorId = 3 WHERE sesionId = 11;  -- correcta: asignar monitor a una sesión sin monitor
