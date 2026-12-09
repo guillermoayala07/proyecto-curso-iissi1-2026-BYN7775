@@ -108,7 +108,8 @@ BEGIN
 END //
 DELIMITER ;
 
-UPDATE reservas SET estado = 'Cancelada' WHERE reservaId = 5;
+/* -- CORRECTA 
+UPDATE reservas SET estado = 'Cancelada' WHERE reservaId = 5;*/
 /*-- DEBE FALLAR
 UPDATE reservas SET estado = 'Cancelada' WHERE reservaId = 1;*/
 
@@ -168,8 +169,8 @@ BEGIN
 END //
 DELIMITER ;
 
--- COMPROBAR QUE LA CANCELACION SIGUE FUNCIONANDO
-UPDATE reservas SET estado = 'Cancelada' WHERE reservaId = 5;
+/* -- COMPROBAR QUE LA CANCELACION SIGUE FUNCIONANDO
+UPDATE reservas SET estado = 'Cancelada' WHERE reservaId = 5;*/
 
 /* -- DEBE FALLAR
 INSERT INTO reservas (socioId, sesionId) VALUES (10, 3);
@@ -205,5 +206,6 @@ DELIMITER ;
 INSERT INTO sesiones (fechaHoraInicio, fechaHoraFin, instalacionId, actividadId, monitorId)
 VALUES ('2026-12-14 18:30', '2026-12-14 19:30', 8, 3, 4);*/
 
-UPDATE sesiones SET monitorId = 4 WHERE sesionId = 7;   -- falla: la sesión 7 se solapa con la 6 que ya tiene el monitor 4
-UPDATE sesiones SET monitorId = 3 WHERE sesionId = 11;  -- correcta: asignar monitor a una sesión sin monitor
+/* -- CORRECTO
+UPDATE sesiones SET monitorId = 4 WHERE sesionId = 7;
+UPDATE sesiones SET monitorId = 3 WHERE sesionId = 11;*/ 
