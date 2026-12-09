@@ -48,10 +48,10 @@ DELIMITER ;
 
 -- COMPROBACION CON RESERVAS
 
--- 1. Reservas correctas
+/* -- Reservas correctas
 CALL pReservarPlaza(15, 3);
 CALL pReservarPlaza(14, 12);
-CALL pReservarPlaza(11, 6);
+CALL pReservarPlaza(11, 6);*/
 
 /*-- Sesiones ya pasadas (deben fallar)
 CALL pReservarPlaza(15, 1);
@@ -114,7 +114,8 @@ BEGIN
 END //
 DELIMITER ; 
 
-CALL pCancelarReserva(10, 5);
+/*-- DEBE FUNCIONAR
+CALL pCancelarReserva(10, 5);*/
 
 /*-- DEBE FALLAR
 CALL pCancelarReserva(10, 5);
@@ -163,8 +164,8 @@ BEGIN
 END //
 DELIMITER ; 
 
--- Correcta
-CALL pAltaSocio('20202020R', 'a@x.com', '622000001', 'Luis', 'Pérez', 'Oro');
+/*-- Correcta
+CALL pAltaSocio('20202020R', 'a@x.com', '622000001', 'Luis', 'Pérez', 'Oro');*/
 
 /* -- DEBEN FALLAR
 CALL pAltaSocio('20202020R', 'b@x.com', '622000002', 'Eva', 'Sanz', 'Oro');
@@ -258,6 +259,7 @@ BEGIN
 END //
 DELIMITER ;
 
-CALL pProgramarSesion('2026-12-20 10:00', '2026-12-20 11:00', 4, 3, NULL);
+/* -- DEBE FUNCIONAR
+CALL pProgramarSesion('2026-12-20 10:00', '2026-12-20 11:00', 4, 3, NULL);*/
 /* -- DEBE FALLAR
 CALL pProgramarSesion('2026-12-20 12:00', '2026-12-20 11:00', 4, 3, NULL);*/ 
