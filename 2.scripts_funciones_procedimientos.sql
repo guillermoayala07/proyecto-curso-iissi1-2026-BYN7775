@@ -263,3 +263,88 @@ DELIMITER ;
 CALL pProgramarSesion('2026-12-20 10:00', '2026-12-20 11:00', 4, 3, NULL);*/
 /* -- DEBE FALLAR
 CALL pProgramarSesion('2026-12-20 12:00', '2026-12-20 11:00', 4, 3, NULL);*/ 
+
+
+-- ==================
+-- FUNCIONES
+-- ==================
+
+-- Nombre y apellidos de un usuario
+DELIMITER //
+CREATE OR REPLACE FUNCTION fNombreCompleto(p_usuarioId INT) RETURNS VARCHAR(511)
+BEGIN
+	RETURN (
+		SELECT CONCAT(nombre, ' ', apellidos)
+		FROM usuarios
+		WHERE usuarioId = p_usuarioId
+	);
+END //
+DELIMITER ;
+
+-- SELECT fNombreCompleto(3); -- Carmen López Vega
+
+-- Devuelve 1 si el plan del socio incluye actividades dirigidas (Oro o Platino) y 0 si es Bronce (R.N.02)
+DELIMITER //
+CREATE OR REPLACE FUNCTION fPermiteActividades(p_socioId INT) RETURNS INT
+BEGIN
+	RETURN (
+		SELECT COUNT(*)
+		FROM socios
+		WHERE usuarioId = p_socioId AND plan <> 'Bronce'
+	);
+END //
+DELIMITER ;
+
+-- SELECT fPermiteActividades(10); -- 1 (Oro)
+-- SELECT fPermiteActividades(8);  -- 0 (Bronce)
+
+-- Numero de reservas activas de una sesion (las canceladas no ocupan plaza)
+DELIMITER //
+CREATE OR REPLACE FUNCTION fNumReservasActivas(p_sesionId INT) RETURNS INT
+BEGIN
+	RETURN (
+		SELECT COUNT(*)
+		FROM reservas
+		WHERE sesionId = p_sesionId AND estado = 'Activa'
+	);
+END //
+DELIMITER ;
+
+-- SELECT fNumReservasActivas(5); -- 4
+
+-- Plazas libres de una sesion = aforo de la instalacion - reservas activas
+DELIMITER //
+CREATE OR REPLACE FUNCTION fPlazasLibres(p_sesionId INT) RETURNS INT
+BEGIN
+	DECLARE v_aforo INT;
+	DECLARE v_reservas INT;
+
+	SET v_aforo = (
+		SELECT i.aforoMaximo
+		FROM sesiones s
+			JOIN instalaciones i ON i.instalacionId = s.instalacionId
+		WHERE s.sesionId = p_sesionId
+	);
+	SET v_reservas = fNumReservasActivas(p_sesionId);
+
+	RETURN v_aforo - v_reservas;
+END //
+DELIMITER ;
+
+-- SELECT fPlazasLibres(5); -- 0 (pista de padel, aforo 4 y 4 reservas)
+-- SELECT fPlazasLibres(3); -- 24
+
+-- Fecha de la rutina mas reciente que un entrenador ha disenado a un socio
+DELIMITER //
+CREATE OR REPLACE FUNCTION fFechaUltimaRutina(p_socioId INT, p_entrenadorId INT) RETURNS DATE
+BEGIN
+	RETURN (
+		SELECT MAX(fechaCreacion)
+		FROM rutinas
+		WHERE socioId = p_socioId AND entrenadorPersonalId = p_entrenadorId
+	);
+END //
+DELIMITER ;
+
+-- SELECT fFechaUltimaRutina(13, 6); -- 2026-11-15
+
